@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [TestNGPractice]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Grouping(failed)">
+    <classes>
+      <class name="Practice.DependsOnMethods">
+        <methods>
+          <include name="login"/>
+          <include name="Placeorder"/>
+          <include name="Add"/>
+          <include name="Checkout"/>
+        </methods>
+      </class> <!-- Practice.DependsOnMethods -->
+    </classes>
+  </test> <!-- Grouping(failed) -->
+</suite> <!-- Failed suite [TestNGPractice] -->

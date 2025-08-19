@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-27T11:09:21 IST" name="Suite" finished-at="2025-07-27T11:09:37 IST" duration-ms="15304">
+    <groups>
+    </groups>
+    <test started-at="2025-07-27T11:09:21 IST" name="Test" finished-at="2025-07-27T11:09:37 IST" duration-ms="15304">
+      <class name="Practice.OrangeHRM">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Practice.OrangeHRM@54d9d12d]" started-at="2025-07-27T11:09:22 IST" name="setup" finished-at="2025-07-27T11:09:36 IST" duration-ms="14514" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLogo()[pri:1, instance:Practice.OrangeHRM@54d9d12d]" started-at="2025-07-27T11:09:36 IST" name="testLogo" finished-at="2025-07-27T11:09:36 IST" duration-ms="62" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogo -->
+        <test-method signature="testTitle()[pri:2, instance:Practice.OrangeHRM@54d9d12d]" started-at="2025-07-27T11:09:36 IST" name="testTitle" finished-at="2025-07-27T11:09:36 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTitle -->
+        <test-method signature="testUrl()[pri:3, instance:Practice.OrangeHRM@54d9d12d]" started-at="2025-07-27T11:09:36 IST" name="testUrl" finished-at="2025-07-27T11:09:36 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUrl -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Practice.OrangeHRM@54d9d12d]" started-at="2025-07-27T11:09:36 IST" name="teardown" finished-at="2025-07-27T11:09:37 IST" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- Practice.OrangeHRM -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
